@@ -8,7 +8,7 @@ function createApp() {
   return http.createServer((req, res) => {
     res.setHeader('Content-Type', 'application/json');
     if (req.url === '/health') {
-      res.end(JSON.stringify({ status: 'ok' }));
+      res.end(JSON.stringify({status: 'ok'}));
     } else if (req.url === '/') {
       res.end(JSON.stringify({
         message: 'Hello from my CI/CD pipeline, this is amazing and a great!',
@@ -16,9 +16,9 @@ function createApp() {
       }));
     } else {
       res.statusCode = 404;
-      res.end(JSON.stringify({ error: 'not found' }));
+      res.end(JSON.stringify({error: 'not found'}));
     }
   });
 }
 
-module.exports = { add, createApp };
+module.exports = {add, createApp};
